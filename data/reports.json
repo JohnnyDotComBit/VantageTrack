@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:59+00:00",
+  "generated_at": "2026-12-10T09:52+00:00",
   "sample": false,
   "assumptions": [
     "Revenue growth per year: 8% or more is strong, below 0% is a concern",
@@ -32,10 +32,10 @@
       "name": "Apple Inc.",
       "currency": "USD",
       "exchange": "NMS",
-      "price": 354.05,
-      "change_pct": 0.013134550449264593,
+      "price": 352.27,
+      "change_pct": -0.005027538483265204,
       "summary": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories, including Apple Watch, AirPods, Beats products, Apple Vision Pro, Apple TV 4K, HomePod, and Apple HomeView, as well as Apple branded and third-party accessories. It also provides advertising services comprising third-party licensing arrangements and own advertising platforms; AppleCare and cloud services; and payment ser",
-      "as_of": "2026-12-09T05:59+00:00",
+      "as_of": "2026-12-10T09:52+00:00",
       "sections": [
         {
           "id": "business",
@@ -50,7 +50,7 @@
             },
             {
               "label": "Market cap",
-              "value": "5.15T",
+              "value": "5.12T",
               "status": "info",
               "note": "Company size on the market.",
               "source": "Yahoo Finance"
@@ -172,7 +172,7 @@
             },
             {
               "label": "P/E (forward)",
-              "value": "33.5x",
+              "value": "33.3x",
               "status": "warn",
               "note": "Based on analyst earnings estimates.",
               "source": "Yahoo Finance"
@@ -186,21 +186,21 @@
             },
             {
               "label": "EV/EBITDA",
-              "value": "30.2x",
+              "value": "30.1x",
               "status": "bad",
               "note": "",
               "source": "Yahoo Finance"
             },
             {
               "label": "PEG ratio",
-              "value": "3.90x",
+              "value": "3.94x",
               "status": "bad",
               "note": "P/E relative to expected growth.",
               "source": "Yahoo Finance"
             },
             {
               "label": "Price to free cash flow",
-              "value": "37.8x",
+              "value": "37.6x",
               "status": "warn",
               "note": "",
               "source": "Yahoo Finance and cash flow statement"
@@ -267,14 +267,14 @@
           "items": [
             {
               "label": "Average daily dollar volume",
-              "value": "15.43B",
+              "value": "15.23B",
               "status": "good",
               "note": "Low trading volume makes it harder to buy or sell at a fair price.",
               "source": "Yahoo Finance"
             },
             {
               "label": "Short interest (share of float)",
-              "value": "1.0%",
+              "value": "1.1%",
               "status": "good",
               "note": "High short interest means many investors are betting against it.",
               "source": "Yahoo Finance"
@@ -288,7 +288,7 @@
             },
             {
               "label": "Price vs 200-day average",
-              "value": "15.0%",
+              "value": "14.4%",
               "status": "good",
               "note": "Shows the longer-term trend.",
               "source": "Yahoo Finance"
@@ -297,7 +297,7 @@
               "label": "52-week range",
               "value": "243.42 to 360.83",
               "status": "info",
-              "note": "Current price 354.05. Be careful buying right after a spike.",
+              "note": "Current price 352.27. Be careful buying right after a spike.",
               "source": "Yahoo Finance"
             },
             {
@@ -347,10 +347,10 @@
       "name": "Microsoft Corporation",
       "currency": "USD",
       "exchange": "NMS",
-      "price": 476.88,
-      "change_pct": 0.03992847329742455,
+      "price": 457.89,
+      "change_pct": -0.03982133870156013,
       "summary": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applications, business solution applications, software development tools, desktop and server management tools, and video games; and devices, such as PCs, tablets, gaming and entertainment consoles, other intelligent devices, and related accessories. The company's Productivity and Business Processes segment offers Microsoft 365 Commercial, Enterprise Mobility + Security, Power BI, Exchange, SharePoint, Mic",
-      "as_of": "2026-12-09T05:59+00:00",
+      "as_of": "2026-12-10T09:52+00:00",
       "sections": [
         {
           "id": "business",
@@ -365,7 +365,7 @@
             },
             {
               "label": "Market cap",
-              "value": "3.54T",
+              "value": "3.40T",
               "status": "info",
               "note": "Company size on the market.",
               "source": "Yahoo Finance"
@@ -480,28 +480,28 @@
           "items": [
             {
               "label": "P/E (trailing)",
-              "value": "24.9x",
+              "value": "23.9x",
               "status": "warn",
               "note": "Compare with competitors and the company's own history.",
               "source": "Yahoo Finance"
             },
             {
               "label": "P/E (forward)",
-              "value": "19.7x",
+              "value": "18.9x",
               "status": "good",
               "note": "Based on analyst earnings estimates.",
               "source": "Yahoo Finance"
             },
             {
               "label": "Price to sales",
-              "value": "10.2x",
-              "status": "bad",
+              "value": "9.8x",
+              "status": "warn",
               "note": "",
               "source": "Yahoo Finance"
             },
             {
               "label": "EV/EBITDA",
-              "value": "17.6x",
+              "value": "16.9x",
               "status": "warn",
               "note": "",
               "source": "Yahoo Finance"
@@ -515,7 +515,7 @@
             },
             {
               "label": "Price to free cash flow",
-              "value": "52.9x",
+              "value": "50.8x",
               "status": "bad",
               "note": "",
               "source": "Yahoo Finance and cash flow statement"
@@ -582,28 +582,28 @@
           "items": [
             {
               "label": "Average daily dollar volume",
-              "value": "11.73B",
+              "value": "11.35B",
               "status": "good",
               "note": "Low trading volume makes it harder to buy or sell at a fair price.",
               "source": "Yahoo Finance"
             },
             {
               "label": "Short interest (share of float)",
-              "value": "0.9%",
+              "value": "1.1%",
               "status": "good",
               "note": "High short interest means many investors are betting against it.",
               "source": "Yahoo Finance"
             },
             {
               "label": "Institutional ownership",
-              "value": "76.9%",
+              "value": "77.0%",
               "status": "good",
               "note": "",
               "source": "Yahoo Finance"
             },
             {
               "label": "Price vs 200-day average",
-              "value": "6.5%",
+              "value": "2.2%",
               "status": "good",
               "note": "Shows the longer-term trend.",
               "source": "Yahoo Finance"
@@ -612,7 +612,7 @@
               "label": "52-week range",
               "value": "349.20 to 559.15",
               "status": "info",
-              "note": "Current price 476.88. Be careful buying right after a spike.",
+              "note": "Current price 457.89. Be careful buying right after a spike.",
               "source": "Yahoo Finance"
             },
             {
@@ -662,10 +662,10 @@
       "name": "Shopify Inc.",
       "currency": "CAD",
       "exchange": "TOR",
-      "price": 215.07,
-      "change_pct": 0.02595048418642376,
+      "price": 220.12,
+      "change_pct": 0.023480727205096086,
       "summary": "Shopify Inc., a commerce technology company, provides tools to start, scale, market, and run a business of various sizes in Canada, the United States, Europe, the Middle East, Africa, the Asia Pacific, and Latin America. The Company offers Shopify platform that enables merchants to manage products and inventory, process orders and payments, fulfill and ship orders, build customer relationships, source products, leverage analytics, and reporting and access financing for running their business across all of their sales channels, including web and mobile storefronts, physical retail locations, so",
-      "as_of": "2026-12-09T05:59+00:00",
+      "as_of": "2026-12-10T09:52+00:00",
       "sections": [
         {
           "id": "business",
@@ -680,7 +680,7 @@
             },
             {
               "label": "Market cap",
-              "value": "276.69B",
+              "value": "283.19B",
               "status": "info",
               "note": "Company size on the market.",
               "source": "Yahoo Finance"
@@ -795,42 +795,42 @@
           "items": [
             {
               "label": "P/E (trailing)",
-              "value": "95.2x",
+              "value": "97.4x",
               "status": "bad",
               "note": "Compare with competitors and the company's own history.",
               "source": "Yahoo Finance"
             },
             {
               "label": "P/E (forward)",
-              "value": "62.2x",
+              "value": "63.6x",
               "status": "bad",
               "note": "Based on analyst earnings estimates.",
               "source": "Yahoo Finance"
             },
             {
               "label": "Price to sales",
-              "value": "19.5x",
+              "value": "20.0x",
               "status": "bad",
               "note": "",
               "source": "Yahoo Finance"
             },
             {
               "label": "EV/EBITDA",
-              "value": "105.2x",
+              "value": "107.7x",
               "status": "bad",
               "note": "",
               "source": "Yahoo Finance"
             },
             {
               "label": "PEG ratio",
-              "value": "3.03x",
+              "value": "3.15x",
               "status": "bad",
               "note": "P/E relative to expected growth.",
               "source": "Yahoo Finance"
             },
             {
               "label": "Price to free cash flow",
-              "value": "137.9x",
+              "value": "141.1x",
               "status": "bad",
               "note": "",
               "source": "Yahoo Finance and cash flow statement"
@@ -864,7 +864,7 @@
             },
             {
               "label": "Insider buying and selling",
-              "value": "68 purchases, 0 sales",
+              "value": "69 purchases, 0 sales",
               "status": "good",
               "note": "Sales are common for pay reasons. Open-market purchases are the stronger signal.",
               "source": "Yahoo Finance"
@@ -897,7 +897,7 @@
           "items": [
             {
               "label": "Average daily dollar volume",
-              "value": "411.29M",
+              "value": "417.64M",
               "status": "good",
               "note": "Low trading volume makes it harder to buy or sell at a fair price.",
               "source": "Yahoo Finance"
@@ -918,7 +918,7 @@
             },
             {
               "label": "Price vs 200-day average",
-              "value": "17.2%",
+              "value": "19.8%",
               "status": "good",
               "note": "Shows the longer-term trend.",
               "source": "Yahoo Finance"
@@ -927,7 +927,7 @@
               "label": "52-week range",
               "value": "129.01 to 255.95",
               "status": "info",
-              "note": "Current price 215.07. Be careful buying right after a spike.",
+              "note": "Current price 220.12. Be careful buying right after a spike.",
               "source": "Yahoo Finance"
             },
             {
@@ -977,10 +977,10 @@
       "name": "Nebius Group N.V.",
       "currency": "USD",
       "exchange": "NMS",
-      "price": 92.535,
-      "change_pct": -0.012538683171486431,
+      "price": 100.11,
+      "change_pct": 0.08186091749067925,
       "summary": "Nebius Group N.V., a technology company, engages in building full-stack infrastructure to service the global AI industry in the United States, the United Kingdom, and internationally. It offers Nebius builds full-stack infrastructure for AI, including large-scale GPU clusters, cloud platforms, and tools and services for developers. The company also provides TripleTen, an edtech platform for re-skilling individuals for careers in technolgy; and Avride, which develops autonomous driving technology for self-driving cars and delivery robotics. It has a strategic alliance with NVIDIA Corporation to",
-      "as_of": "2026-12-09T05:59+00:00",
+      "as_of": "2026-12-10T09:52+00:00",
       "sections": [
         {
           "id": "business",
@@ -995,7 +995,7 @@
             },
             {
               "label": "Market cap",
-              "value": "27.10B",
+              "value": "29.32B",
               "status": "info",
               "note": "Company size on the market.",
               "source": "Yahoo Finance"
@@ -1117,21 +1117,21 @@
             },
             {
               "label": "P/E (forward)",
-              "value": "-30.4x",
+              "value": "-32.9x",
               "status": "good",
               "note": "Based on analyst earnings estimates.",
               "source": "Yahoo Finance"
             },
             {
               "label": "Price to sales",
-              "value": "12.4x",
+              "value": "13.4x",
               "status": "bad",
               "note": "",
               "source": "Yahoo Finance"
             },
             {
               "label": "EV/EBITDA",
-              "value": "58.4x",
+              "value": "62.1x",
               "status": "bad",
               "note": "",
               "source": "Yahoo Finance"
@@ -1212,28 +1212,28 @@
           "items": [
             {
               "label": "Average daily dollar volume",
-              "value": "2.26B",
+              "value": "2.46B",
               "status": "good",
               "note": "Low trading volume makes it harder to buy or sell at a fair price.",
               "source": "Yahoo Finance"
             },
             {
               "label": "Short interest (share of float)",
-              "value": "21.3%",
+              "value": "21.6%",
               "status": "bad",
               "note": "High short interest means many investors are betting against it.",
               "source": "Yahoo Finance"
             },
             {
               "label": "Institutional ownership",
-              "value": "70.8%",
+              "value": "70.9%",
               "status": "good",
               "note": "",
               "source": "Yahoo Finance"
             },
             {
               "label": "Price vs 200-day average",
-              "value": "-48.5%",
+              "value": "-44.3%",
               "status": "bad",
               "note": "Shows the longer-term trend.",
               "source": "Yahoo Finance"
@@ -1242,7 +1242,7 @@
               "label": "52-week range",
               "value": "73.52 to 299.86",
               "status": "info",
-              "note": "Current price 92.53. Be careful buying right after a spike.",
+              "note": "Current price 100.11. Be careful buying right after a spike.",
               "source": "Yahoo Finance"
             },
             {
